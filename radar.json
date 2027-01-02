@@ -1,44 +1,23 @@
 {
- "t": 1798845978.9163308,
- "dauer_s": 227,
+ "t": 1798848041.0588636,
+ "dauer_s": 236,
  "counts": {
-  "Eingang": 124,
-  "Markt": 17,
-  "Contract": 13,
-  "Holder": 4,
-  "Cluster": 4,
-  "Handel": 4,
-  "Timing": 3
+  "Eingang": 122,
+  "Markt": 18,
+  "Contract": 15,
+  "Holder": 6,
+  "Cluster": 6,
+  "Handel": 6,
+  "Timing": 4
  },
  "learn": {
   "bots": {
-   "trail": {
-    "n": 541,
-    "win": 32,
-    "pnl": 416.46,
-    "open": 2,
-    "cash": 336.19
-   },
-   "qualitaet": {
-    "n": 21,
-    "win": 14,
-    "pnl": -6.7,
-    "open": 0,
-    "cash": 23.3
-   },
-   "muster": {
-    "n": 105,
-    "win": 19,
-    "pnl": -22.54,
-    "open": 0,
-    "cash": 7.46
-   },
-   "alle": {
-    "n": 440,
-    "win": 40,
-    "pnl": 923.84,
+   "smart": {
+    "n": 229,
+    "win": 31,
+    "pnl": -22.25,
     "open": 1,
-    "cash": 829.84
+    "cash": 6.74
    },
    "14tage": {
     "n": 237,
@@ -54,12 +33,33 @@
     "open": 0,
     "cash": 329.9
    },
-   "smart": {
-    "n": 229,
-    "win": 31,
-    "pnl": -22.25,
+   "alle": {
+    "n": 440,
+    "win": 40,
+    "pnl": 923.84,
     "open": 1,
-    "cash": 6.74
+    "cash": 829.84
+   },
+   "muster": {
+    "n": 105,
+    "win": 19,
+    "pnl": -22.54,
+    "open": 0,
+    "cash": 7.46
+   },
+   "qualitaet": {
+    "n": 21,
+    "win": 14,
+    "pnl": -6.7,
+    "open": 0,
+    "cash": 23.3
+   },
+   "trail": {
+    "n": 541,
+    "win": 32,
+    "pnl": 416.46,
+    "open": 2,
+    "cash": 336.19
    }
   },
   "trades": 2510,
@@ -221,52 +221,223 @@
  },
  "stop_default": 15,
  "tp_default": 48,
- "holdings_t": 1798835185.513721,
+ "holdings_t": 1798847805.0145724,
  "rows": [
+  {
+   "addr": "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump",
+   "sym": "DIABLO",
+   "name": "DIABLO by Grok5",
+   "mc": 330644,
+   "liq": 54513.61,
+   "vol24": 2174196.69,
+   "ch1": 14.54,
+   "ch24": 639,
+   "age_d": 0.5,
+   "buys": 23984,
+   "sells": 17800,
+   "top10": 21.164888555990846,
+   "insider": 4.927250456143569,
+   "cluster": 0,
+   "funnel": "weich: Timing",
+   "warns": [],
+   "risk_soft": [],
+   "src": "smart+trending",
+   "score": 55,
+   "parts": {
+    "Smart-Money": 30,
+    "Kursbild": 0,
+    "Basis-Muster": 10,
+    "Markt-Qualit\u00e4t": 15,
+    "Bot-Historie": 0
+   },
+   "checks": {
+    "MC 331k (150k\u20131 Mio.)": true,
+    "Alter 0.5 Tage (1,5\u201314)": false,
+    "Liquidit\u00e4t 16 % der MC (\u226510 %)": true,
+    "24 h +639 % (kein Pump)": false,
+    "1 h +15 % (ruhig)": false,
+    "Volumen 658 % der MC (\u226530 %)": true
+   },
+   "shape": {},
+   "notes": [
+    "2 Pool-Wallet(s) kaufen gerade (955 $)",
+    "2 Pool-Wallet(s) halten den Coin"
+   ],
+   "light": "gelb",
+   "smart": {
+    "sym": "DIABLO",
+    "wallets": [
+     "2Suh6vEocM2eVQcfvtPZu91ZxXsXRVnaK2pVrV1YsueA",
+     "BeQiVujYgEpddTVg22z2j6ZqqVfdeeyzEBUYqHBGnRb8"
+    ],
+    "good": 2,
+    "usd": 954.81,
+    "t": 1798846756
+   },
+   "hold": {
+    "n": 2,
+    "wallets": [
+     {
+      "wallet": "BeQiVujYgEpddTVg22z2j6ZqqVfdeeyzEBUYqHBGnRb8",
+      "usd": 1441.98,
+      "pnl10": 84.649,
+      "ohne_top": 36.924,
+      "win": 80.0,
+      "wal": true
+     },
+     {
+      "wallet": "2Suh6vEocM2eVQcfvtPZu91ZxXsXRVnaK2pVrV1YsueA",
+      "usd": 353.88,
+      "pnl10": 19.143,
+      "ohne_top": 4.475,
+      "win": 30.0,
+      "wal": true
+     }
+    ]
+   },
+   "plan": {
+    "stop_mc": 281047,
+    "stop_pct": -15,
+    "tp1_mc": 396773,
+    "tp1_pct": 20,
+    "tp_mc": 489353,
+    "tp_pct": 48,
+    "tp_note": "Median-Peak kleiner Coins \u00fcber 1\u20133 Tage"
+   }
+  },
+  {
+   "addr": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
+   "sym": "pixel",
+   "name": "\u50cf\u7d20\u8c37",
+   "mc": 130597,
+   "liq": 28221.57,
+   "vol24": 100643.96,
+   "ch1": -5.73,
+   "ch24": 216,
+   "age_d": 15.2,
+   "buys": 1138,
+   "sells": 1370,
+   "top10": 22.38205064486579,
+   "insider": 7.161719790947887,
+   "cluster": 0,
+   "funnel": "alle Regeln",
+   "warns": [
+    "Insider halten 7.2 %"
+   ],
+   "risk_soft": [],
+   "src": "smart",
+   "score": 43,
+   "parts": {
+    "Smart-Money": 5,
+    "Kursbild": 8,
+    "Basis-Muster": 10,
+    "Markt-Qualit\u00e4t": 15,
+    "Bot-Historie": 5
+   },
+   "checks": {
+    "MC 131k (150k\u20131 Mio.)": false,
+    "Alter 15.2 Tage (1,5\u201314)": false,
+    "Liquidit\u00e4t 22 % der MC (\u226510 %)": true,
+    "24 h +216 % (kein Pump)": false,
+    "1 h -6 % (ruhig)": true,
+    "Volumen 77 % der MC (\u226530 %)": true
+   },
+   "shape": {
+    "ath_mc": 633928,
+    "low12_mc": 124505,
+    "now_vs_ath": 21,
+    "h_since_low": 76,
+    "vol_up": 1.11,
+    "r1": -8,
+    "r6": -20,
+    "r24": 214,
+    "profiles": {
+     "R\u00fccksetzer im Aufw\u00e4rtstrend": false,
+     "Trend nahe Hoch": false,
+     "Seitw\u00e4rts, dann Volumen": false,
+     "Boden nach Absturz + Volumen": false,
+     "Boden nach Absturz": true
+    },
+    "best": [
+     "Boden nach Absturz",
+     8
+    ],
+    "pump": false
+   },
+   "notes": [
+    "1 Pool-Wallet(s) halten den Coin",
+    "Kursbild: Boden nach Absturz",
+    "Bots: 2 von 3 Trades im Plus"
+   ],
+   "light": "grau",
+   "smart": null,
+   "hold": {
+    "n": 1,
+    "wallets": [
+     {
+      "wallet": "2L17Sw85Lh2Ca7ejEzWqyJsZ3yS4DxQhYr52X5H5xRns",
+      "usd": 1190.49,
+      "pnl10": 23.158,
+      "ohne_top": -75.44,
+      "win": 40.0,
+      "wal": true
+     }
+    ]
+   },
+   "plan": {
+    "stop_mc": 111007,
+    "stop_pct": -15,
+    "tp1_mc": 156716,
+    "tp1_pct": 20,
+    "tp_mc": 261194,
+    "tp_pct": 100,
+    "tp_note": "Ziel aus dem R\u00fcckblick-Test"
+   }
+  },
   {
    "addr": "GuVRiNCjVGodq94dnxREcbgYwYxY4fFgM91Cqz2V11WT",
    "sym": "DEWAR",
    "name": "Dewar",
-   "mc": 177540,
-   "liq": 36017.71,
-   "vol24": 172284.7,
-   "ch1": 6.11,
-   "ch24": -0.83,
+   "mc": 185632,
+   "liq": 36757.29,
+   "vol24": 159354.3,
+   "ch1": 4.72,
+   "ch24": 25.38,
    "age_d": 5.0,
-   "buys": 1102,
-   "sells": 854,
-   "top10": 29.2508153809148,
+   "buys": 999,
+   "sells": 795,
+   "top10": 28.997852133617858,
    "insider": 2.1868477417602983,
    "cluster": 3.96,
    "funnel": "alle Regeln",
    "warns": [],
    "risk_soft": [],
    "src": "smart",
-   "score": 45,
+   "score": 40,
    "parts": {
-    "Smart-Money": 10,
+    "Smart-Money": 5,
     "Kursbild": 0,
     "Basis-Muster": 20,
     "Markt-Qualit\u00e4t": 15,
     "Bot-Historie": 0
    },
    "checks": {
-    "MC 178k (150k\u20131 Mio.)": true,
+    "MC 186k (150k\u20131 Mio.)": true,
     "Alter 5.0 Tage (1,5\u201314)": true,
     "Liquidit\u00e4t 20 % der MC (\u226510 %)": true,
-    "24 h -1 % (kein Pump)": true,
-    "1 h +6 % (ruhig)": true,
-    "Volumen 97 % der MC (\u226530 %)": true
+    "24 h +25 % (kein Pump)": true,
+    "1 h +5 % (ruhig)": true,
+    "Volumen 86 % der MC (\u226530 %)": true
    },
    "shape": {
-    "ath_mc": 393778,
-    "low12_mc": 133585,
-    "now_vs_ath": 45,
+    "ath_mc": 394599,
+    "low12_mc": 133864,
+    "now_vs_ath": 47,
     "h_since_low": 1,
-    "vol_up": 0.95,
-    "r1": 1,
-    "r6": -37,
-    "r24": 21,
+    "vol_up": 0.97,
+    "r1": 5,
+    "r6": -34,
+    "r24": 26,
     "profiles": {
      "R\u00fccksetzer im Aufw\u00e4rtstrend": false,
      "Trend nahe Hoch": false,
@@ -278,97 +449,29 @@
     "pump": false
    },
    "notes": [
-    "2 Pool-Wallet(s) halten den Coin"
+    "1 Pool-Wallet(s) halten den Coin"
    ],
    "light": "grau",
    "smart": null,
    "hold": {
-    "n": 2,
+    "n": 1,
     "wallets": [
      {
       "wallet": "2L17Sw85Lh2Ca7ejEzWqyJsZ3yS4DxQhYr52X5H5xRns",
-      "usd": 1656.53,
+      "usd": 1501.38,
       "pnl10": 23.158,
       "ohne_top": -75.44,
       "win": 40.0,
       "wal": true
-     },
-     {
-      "wallet": "x2ttRtsRh1Hdym6rsbqbBHzWFCmDVzersXWNu9nFeST",
-      "usd": 822.07,
-      "pnl10": 2.581,
-      "ohne_top": 1.02,
-      "win": 80.0,
-      "wal": false
      }
     ]
    },
    "plan": {
-    "stop_mc": 129577,
-    "stop_pct": -27,
-    "tp1_mc": 213048,
+    "stop_mc": 129942,
+    "stop_pct": -30,
+    "tp1_mc": 222758,
     "tp1_pct": 20,
-    "tp_mc": 262759,
-    "tp_pct": 48,
-    "tp_note": "Median-Peak kleiner Coins \u00fcber 1\u20133 Tage"
-   }
-  },
-  {
-   "addr": "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump",
-   "sym": "DIABLO",
-   "name": "DIABLO by Grok5",
-   "mc": 270363,
-   "liq": 48955.52,
-   "vol24": 2148618.82,
-   "ch1": -10.16,
-   "ch24": 504,
-   "age_d": 0.5,
-   "buys": 23697,
-   "sells": 17555,
-   "top10": 20.63198854130397,
-   "insider": 4.511861643679954,
-   "cluster": 0,
-   "funnel": "weich: Timing",
-   "warns": [],
-   "risk_soft": [],
-   "src": "smart+trending",
-   "score": 43,
-   "parts": {
-    "Smart-Money": 15,
-    "Kursbild": 0,
-    "Basis-Muster": 13,
-    "Markt-Qualit\u00e4t": 15,
-    "Bot-Historie": 0
-   },
-   "checks": {
-    "MC 270k (150k\u20131 Mio.)": true,
-    "Alter 0.5 Tage (1,5\u201314)": false,
-    "Liquidit\u00e4t 18 % der MC (\u226510 %)": true,
-    "24 h +504 % (kein Pump)": false,
-    "1 h -10 % (ruhig)": true,
-    "Volumen 795 % der MC (\u226530 %)": true
-   },
-   "shape": {},
-   "notes": [
-    "1 Pool-Wallet(s) kaufen gerade (627 $)"
-   ],
-   "light": "gelb",
-   "smart": {
-    "sym": "DIABLO",
-    "wallets": [
-     "BeQiVujYgEpddTVg22z2j6ZqqVfdeeyzEBUYqHBGnRb8"
-    ],
-    "good": 1,
-    "usd": 626.7,
-    "t": 1798841592
-   },
-   "hold": null,
-   "plan": {
-    "stop_mc": 229809,
-    "stop_pct": -15,
-    "tp1_mc": 324436,
-    "tp1_pct": 20,
-    "tp_mc": 400137,
+    "tp_mc": 274735,
     "tp_pct": 48,
     "tp_note": "Median-Peak kleiner Coins \u00fcber 1\u20133 Tage"
    }
@@ -377,16 +480,16 @@
    "addr": "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC",
    "sym": "PLAY",
    "name": "Playmint",
-   "mc": 241959,
-   "liq": 31660.48,
-   "vol24": 116565.28,
-   "ch1": -28.33,
-   "ch24": 35.08,
+   "mc": 233725,
+   "liq": 31043.09,
+   "vol24": 119587.26,
+   "ch1": -19.42,
+   "ch24": 30.3,
    "age_d": 9.5,
-   "buys": 1269,
-   "sells": 1214,
-   "top10": 30.33142815472037,
-   "insider": 1.714966711831582,
+   "buys": 1346,
+   "sells": 1258,
+   "top10": 30.428841628670128,
+   "insider": 1.7149667132687543,
    "cluster": null,
    "funnel": "weich: Contract",
    "warns": [],
@@ -394,32 +497,32 @@
     "LP nur 38 % gelockt"
    ],
    "src": "smart",
-   "score": 35,
+   "score": 40,
    "parts": {
     "Smart-Money": 5,
     "Kursbild": 8,
     "Basis-Muster": 17,
-    "Markt-Qualit\u00e4t": 10,
+    "Markt-Qualit\u00e4t": 15,
     "Bot-Historie": 5,
     "Risiko": -10
    },
    "checks": {
-    "MC 242k (150k\u20131 Mio.)": true,
+    "MC 234k (150k\u20131 Mio.)": true,
     "Alter 9.5 Tage (1,5\u201314)": true,
     "Liquidit\u00e4t 13 % der MC (\u226510 %)": true,
-    "24 h +35 % (kein Pump)": true,
-    "1 h -28 % (ruhig)": false,
-    "Volumen 48 % der MC (\u226530 %)": true
+    "24 h +30 % (kein Pump)": true,
+    "1 h -19 % (ruhig)": false,
+    "Volumen 51 % der MC (\u226530 %)": true
    },
    "shape": {
-    "ath_mc": 1282802,
-    "low12_mc": 216880,
+    "ath_mc": 1217888,
+    "low12_mc": 205905,
     "now_vs_ath": 19,
     "h_since_low": 77,
-    "vol_up": 1.25,
-    "r1": -22,
-    "r6": -27,
-    "r24": 28,
+    "vol_up": 1.33,
+    "r1": -21,
+    "r6": -26,
+    "r24": 30,
     "profiles": {
      "R\u00fccksetzer im Aufw\u00e4rtstrend": false,
      "Trend nahe Hoch": false,
@@ -446,7 +549,7 @@
     "wallets": [
      {
       "wallet": "2L17Sw85Lh2Ca7ejEzWqyJsZ3yS4DxQhYr52X5H5xRns",
-      "usd": 4684.53,
+      "usd": 2962.91,
       "pnl10": 23.158,
       "ohne_top": -75.44,
       "win": 40.0,
@@ -455,89 +558,93 @@
     ]
    },
    "plan": {
-    "stop_mc": 205665,
+    "stop_mc": 198666,
     "stop_pct": -15,
-    "tp1_mc": 290351,
+    "tp1_mc": 280470,
     "tp1_pct": 20,
-    "tp_mc": 483918,
+    "tp_mc": 467450,
     "tp_pct": 100,
     "tp_note": "Ziel aus dem R\u00fcckblick-Test"
    }
   },
   {
-   "addr": "HrZh7koZFedTSHng4bVmhULwejpmVdSKUYxaf2N5im1b",
-   "sym": "CATOSHI",
-   "name": "Catoshi Rush",
-   "mc": 692875,
-   "liq": 132213.81,
-   "vol24": 300419.01,
-   "ch1": -25.13,
-   "ch24": 19.27,
-   "age_d": 109.2,
-   "buys": 1767,
-   "sells": 1381,
-   "top10": 79.10636014241163,
-   "insider": 8.677294267274762,
+   "addr": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
+   "sym": "$LEANBOY",
+   "name": "leanboy",
+   "mc": 197883,
+   "liq": 35029.32,
+   "vol24": 1320512.89,
+   "ch1": -9.08,
+   "ch24": -75.89,
+   "age_d": 1.4,
+   "buys": 53969,
+   "sells": 14075,
+   "top10": 17.18809319809006,
+   "insider": 28.370356164841194,
    "cluster": null,
-   "funnel": "weich: Contract",
+   "funnel": "weich: Holder",
    "warns": [],
    "risk_soft": [
-    "RugCheck: Single holder ownership",
-    "Top-10 halten 79 %"
+    "Insider halten 28 %"
    ],
-   "src": "smart",
-   "score": 33,
+   "src": "smart+trending",
+   "score": 31,
    "parts": {
-    "Smart-Money": 5,
-    "Kursbild": 25,
+    "Smart-Money": 20,
+    "Kursbild": 0,
     "Basis-Muster": 13,
     "Markt-Qualit\u00e4t": 10,
     "Bot-Historie": 0,
-    "Risiko": -20
+    "Risiko": -12
    },
    "checks": {
-    "MC 693k (150k\u20131 Mio.)": true,
-    "Alter 109.2 Tage (1,5\u201314)": false,
-    "Liquidit\u00e4t 19 % der MC (\u226510 %)": true,
-    "24 h +19 % (kein Pump)": true,
-    "1 h -25 % (ruhig)": false,
-    "Volumen 43 % der MC (\u226530 %)": true
+    "MC 198k (150k\u20131 Mio.)": true,
+    "Alter 1.4 Tage (1,5\u201314)": false,
+    "Liquidit\u00e4t 18 % der MC (\u226510 %)": true,
+    "24 h -76 % (kein Pump)": false,
+    "1 h -9 % (ruhig)": true,
+    "Volumen 667 % der MC (\u226530 %)": true
    },
    "shape": {
-    "ath_mc": 859879,
-    "low12_mc": 342101,
-    "now_vs_ath": 81,
-    "h_since_low": 6,
-    "vol_up": 1.77,
-    "r1": 0,
-    "r6": -16,
-    "r24": 103,
+    "ath_mc": 1132533,
+    "low12_mc": 181869,
+    "now_vs_ath": 17,
+    "h_since_low": 0,
+    "vol_up": 1.37,
+    "r1": -14,
+    "r6": -64,
+    "r24": -77,
     "profiles": {
-     "R\u00fccksetzer im Aufw\u00e4rtstrend": true,
-     "Trend nahe Hoch": true,
+     "R\u00fccksetzer im Aufw\u00e4rtstrend": false,
+     "Trend nahe Hoch": false,
      "Seitw\u00e4rts, dann Volumen": false,
      "Boden nach Absturz + Volumen": false,
      "Boden nach Absturz": false
     },
-    "best": [
-     "R\u00fccksetzer im Aufw\u00e4rtstrend",
-     25
-    ],
+    "best": null,
     "pump": false
    },
    "notes": [
+    "1 Pool-Wallet(s) kaufen gerade (621 $)",
     "1 Pool-Wallet(s) halten den Coin",
-    "Kursbild: R\u00fccksetzer im Aufw\u00e4rtstrend",
-    "Risiken: RugCheck: Single holder ownership; Top-10 halten 79 %"
+    "Risiken: Insider halten 28 %"
    ],
    "light": "grau",
-   "smart": null,
+   "smart": {
+    "sym": "$LEANBOY",
+    "wallets": [
+     "2Suh6vEocM2eVQcfvtPZu91ZxXsXRVnaK2pVrV1YsueA"
+    ],
+    "good": 1,
+    "usd": 621.15,
+    "t": 1798845498
+   },
    "hold": {
     "n": 1,
     "wallets": [
      {
       "wallet": "2Suh6vEocM2eVQcfvtPZu91ZxXsXRVnaK2pVrV1YsueA",
-      "usd": 1032.73,
+      "usd": 1621.83,
       "pnl10": 19.143,
       "ohne_top": 4.475,
       "win": 30.0,
@@ -546,11 +653,169 @@
     ]
    },
    "plan": {
-    "stop_mc": 485012,
-    "stop_pct": -30,
-    "tp1_mc": 831450,
+    "stop_mc": 168201,
+    "stop_pct": -15,
+    "tp1_mc": 237460,
     "tp1_pct": 20,
-    "tp_mc": 1385750,
+    "tp_mc": 292867,
+    "tp_pct": 48,
+    "tp_note": "Median-Peak kleiner Coins \u00fcber 1\u20133 Tage"
+   }
+  },
+  {
+   "addr": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
+   "sym": "LM",
+   "name": "Large Meme",
+   "mc": 322936,
+   "liq": 41522.18,
+   "vol24": 2465430.96,
+   "ch1": -27.58,
+   "ch24": 1120,
+   "age_d": 0.3,
+   "buys": 44008,
+   "sells": 46854,
+   "top10": 16.954896152842736,
+   "insider": 7.3390553590875225,
+   "cluster": 0,
+   "funnel": "weich: Timing",
+   "warns": [
+    "Insider halten 7.3 %"
+   ],
+   "risk_soft": [],
+   "src": "smart+trending",
+   "score": 30,
+   "parts": {
+    "Smart-Money": 5,
+    "Kursbild": 0,
+    "Basis-Muster": 10,
+    "Markt-Qualit\u00e4t": 15,
+    "Bot-Historie": 0
+   },
+   "checks": {
+    "MC 323k (150k\u20131 Mio.)": true,
+    "Alter 0.3 Tage (1,5\u201314)": false,
+    "Liquidit\u00e4t 13 % der MC (\u226510 %)": true,
+    "24 h +1120 % (kein Pump)": false,
+    "1 h -28 % (ruhig)": false,
+    "Volumen 763 % der MC (\u226530 %)": true
+   },
+   "shape": {},
+   "notes": [
+    "1 Pool-Wallet(s) halten den Coin"
+   ],
+   "light": "grau",
+   "smart": null,
+   "hold": {
+    "n": 1,
+    "wallets": [
+     {
+      "wallet": "2Suh6vEocM2eVQcfvtPZu91ZxXsXRVnaK2pVrV1YsueA",
+      "usd": 931.01,
+      "pnl10": 19.143,
+      "ohne_top": 4.475,
+      "win": 30.0,
+      "wal": true
+     }
+    ]
+   },
+   "plan": {
+    "stop_mc": 274496,
+    "stop_pct": -15,
+    "tp1_mc": 387523,
+    "tp1_pct": 20,
+    "tp_mc": 477945,
+    "tp_pct": 48,
+    "tp_note": "Median-Peak kleiner Coins \u00fcber 1\u20133 Tage"
+   }
+  },
+  {
+   "addr": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+   "sym": "AINN",
+   "name": "AI News Network",
+   "mc": 958898,
+   "liq": 83319.41,
+   "vol24": 894122.61,
+   "ch1": 14.18,
+   "ch24": -34.69,
+   "age_d": 2.8,
+   "buys": 7977,
+   "sells": 7998,
+   "top10": 17.0933030981835,
+   "insider": 14.133164031750958,
+   "cluster": null,
+   "funnel": "weich: Holder",
+   "warns": [
+    "Liquidit\u00e4t 9 % der MC"
+   ],
+   "risk_soft": [
+    "Insider halten 14 %"
+   ],
+   "src": "smart+trending",
+   "score": 30,
+   "parts": {
+    "Smart-Money": 5,
+    "Kursbild": 8,
+    "Basis-Muster": 13,
+    "Markt-Qualit\u00e4t": 10,
+    "Bot-Historie": 0,
+    "Risiko": -6
+   },
+   "checks": {
+    "MC 959k (150k\u20131 Mio.)": true,
+    "Alter 2.8 Tage (1,5\u201314)": true,
+    "Liquidit\u00e4t 9 % der MC (\u226510 %)": false,
+    "24 h -35 % (kein Pump)": true,
+    "1 h +14 % (ruhig)": false,
+    "Volumen 93 % der MC (\u226530 %)": true
+   },
+   "shape": {
+    "ath_mc": 2635122,
+    "low12_mc": 616319,
+    "now_vs_ath": 36,
+    "h_since_low": 46,
+    "vol_up": 1.37,
+    "r1": 14,
+    "r6": 36,
+    "r24": -36,
+    "profiles": {
+     "R\u00fccksetzer im Aufw\u00e4rtstrend": false,
+     "Trend nahe Hoch": false,
+     "Seitw\u00e4rts, dann Volumen": false,
+     "Boden nach Absturz + Volumen": false,
+     "Boden nach Absturz": true
+    },
+    "best": [
+     "Boden nach Absturz",
+     8
+    ],
+    "pump": false
+   },
+   "notes": [
+    "1 Pool-Wallet(s) halten den Coin",
+    "Kursbild: Boden nach Absturz",
+    "Risiken: Insider halten 14 %"
+   ],
+   "light": "grau",
+   "smart": null,
+   "hold": {
+    "n": 1,
+    "wallets": [
+     {
+      "wallet": "2Suh6vEocM2eVQcfvtPZu91ZxXsXRVnaK2pVrV1YsueA",
+      "usd": 763.95,
+      "pnl10": 19.143,
+      "ohne_top": 4.475,
+      "win": 30.0,
+      "wal": true
+     }
+    ]
+   },
+   "plan": {
+    "stop_mc": 671229,
+    "stop_pct": -30,
+    "tp1_mc": 1150678,
+    "tp1_pct": 20,
+    "tp_mc": 1917796,
     "tp_pct": 100,
     "tp_note": "Ziel aus dem R\u00fcckblick-Test"
    }
@@ -559,16 +824,16 @@
    "addr": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
    "sym": "SIR",
    "name": "Self-Improving Replicator",
-   "mc": 1830453,
-   "liq": 102218.78,
-   "vol24": 1977585.33,
-   "ch1": -9.33,
-   "ch24": 284,
+   "mc": 1576112,
+   "liq": 94772.06,
+   "vol24": 2014892.88,
+   "ch1": -24.98,
+   "ch24": 273,
    "age_d": 3.0,
-   "buys": 31048,
-   "sells": 36249,
-   "top10": 24.313864843225993,
-   "insider": 35.85144256517367,
+   "buys": 31481,
+   "sells": 36619,
+   "top10": 24.421992828973973,
+   "insider": 36.02534186385655,
    "cluster": null,
    "funnel": "weich: Holder",
    "warns": [
@@ -578,32 +843,32 @@
     "Insider halten 36 %"
    ],
    "src": "smart+trending",
-   "score": 30,
+   "score": 27,
    "parts": {
     "Smart-Money": 30,
     "Kursbild": 0,
-    "Basis-Muster": 10,
+    "Basis-Muster": 7,
     "Markt-Qualit\u00e4t": 10,
     "Bot-Historie": 0,
     "Risiko": -20
    },
    "checks": {
-    "MC 1.8 Mio. (150k\u20131 Mio.)": false,
+    "MC 1.6 Mio. (150k\u20131 Mio.)": false,
     "Alter 3.0 Tage (1,5\u201314)": true,
     "Liquidit\u00e4t 6 % der MC (\u226510 %)": false,
-    "24 h +284 % (kein Pump)": false,
-    "1 h -9 % (ruhig)": true,
-    "Volumen 108 % der MC (\u226530 %)": true
+    "24 h +273 % (kein Pump)": false,
+    "1 h -25 % (ruhig)": false,
+    "Volumen 128 % der MC (\u226530 %)": true
    },
    "shape": {
-    "ath_mc": 2477428,
-    "low12_mc": 963819,
-    "now_vs_ath": 74,
-    "h_since_low": 2,
-    "vol_up": 1.57,
-    "r1": -15,
-    "r6": 66,
-    "r24": 362,
+    "ath_mc": 2563502,
+    "low12_mc": 997306,
+    "now_vs_ath": 61,
+    "h_since_low": 0,
+    "vol_up": 1.68,
+    "r1": -29,
+    "r6": 38,
+    "r24": 285,
     "profiles": {
      "R\u00fccksetzer im Aufw\u00e4rtstrend": false,
      "Trend nahe Hoch": false,
@@ -635,7 +900,7 @@
     "wallets": [
      {
       "wallet": "H3iAMzJQnstJaWD7XALtbJ6EHdZhFd4bwv9TJySmdkFs",
-      "usd": 2936.69,
+      "usd": 2462.38,
       "pnl10": 21.297,
       "ohne_top": 0.535,
       "win": 40.0,
@@ -643,107 +908,15 @@
      },
      {
       "wallet": "2Suh6vEocM2eVQcfvtPZu91ZxXsXRVnaK2pVrV1YsueA",
-      "usd": 2451.97,
+      "usd": 2055.95,
       "pnl10": 19.143,
       "ohne_top": 4.475,
       "win": 30.0,
       "wal": true
      },
      {
-      "wallet": "DoYfpDfAzzYReVKkjhN9uG82298gBABKQL9uRHt52h8P",
-      "usd": 513.09,
-      "pnl10": 18.872,
-      "ohne_top": -2.933,
-      "win": 30.0,
-      "wal": false
-     }
-    ]
-   },
-   "plan": {
-    "stop_mc": 1281317,
-    "stop_pct": -30,
-    "tp1_mc": 2196544,
-    "tp1_pct": 20,
-    "tp_mc": 2709070,
-    "tp_pct": 48,
-    "tp_note": "Median-Peak kleiner Coins \u00fcber 1\u20133 Tage"
-   }
-  },
-  {
-   "addr": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
-   "sym": "AINN",
-   "name": "AI News Network",
-   "mc": 942253,
-   "liq": 82671.09,
-   "vol24": 896211.77,
-   "ch1": 28.2,
-   "ch24": -30.96,
-   "age_d": 2.8,
-   "buys": 8025,
-   "sells": 8074,
-   "top10": 17.0933030981835,
-   "insider": 14.109569813830788,
-   "cluster": null,
-   "funnel": "weich: Holder",
-   "warns": [
-    "Liquidit\u00e4t 9 % der MC"
-   ],
-   "risk_soft": [
-    "Insider halten 14 %"
-   ],
-   "src": "smart+trending",
-   "score": 30,
-   "parts": {
-    "Smart-Money": 5,
-    "Kursbild": 8,
-    "Basis-Muster": 13,
-    "Markt-Qualit\u00e4t": 10,
-    "Bot-Historie": 0,
-    "Risiko": -6
-   },
-   "checks": {
-    "MC 942k (150k\u20131 Mio.)": true,
-    "Alter 2.8 Tage (1,5\u201314)": true,
-    "Liquidit\u00e4t 9 % der MC (\u226510 %)": false,
-    "24 h -31 % (kein Pump)": true,
-    "1 h +28 % (ruhig)": false,
-    "Volumen 95 % der MC (\u226530 %)": true
-   },
-   "shape": {
-    "ath_mc": 2618338,
-    "low12_mc": 612393,
-    "now_vs_ath": 36,
-    "h_since_low": 46,
-    "vol_up": 1.29,
-    "r1": 13,
-    "r6": 34,
-    "r24": -37,
-    "profiles": {
-     "R\u00fccksetzer im Aufw\u00e4rtstrend": false,
-     "Trend nahe Hoch": false,
-     "Seitw\u00e4rts, dann Volumen": false,
-     "Boden nach Absturz + Volumen": false,
-     "Boden nach Absturz": true
-    },
-    "best": [
-     "Boden nach Absturz",
-     8
-    ],
-    "pump": false
-   },
-   "notes": [
-    "1 Pool-Wallet(s) halten den Coin",
-    "Kursbild: Boden nach Absturz",
-    "Risiken: Insider halten 14 %"
-   ],
-   "light": "grau",
-   "smart": null,
-   "hold": {
-    "n": 1,
-    "wallets": [
-     {
       "wallet": "G1wtUxVAmMYCLsTAt2w5HbEd1ptKJmBLgPZPfQPwGL7o",
-      "usd": 264.97,
+      "usd": 197.28,
       "pnl10": 4.159,
       "ohne_top": 2.672,
       "win": 80.0,
@@ -752,29 +925,103 @@
     ]
    },
    "plan": {
-    "stop_mc": 659577,
+    "stop_mc": 1103278,
     "stop_pct": -30,
-    "tp1_mc": 1130704,
+    "tp1_mc": 1891334,
     "tp1_pct": 20,
-    "tp_mc": 1884506,
-    "tp_pct": 100,
-    "tp_note": "Ziel aus dem R\u00fcckblick-Test"
+    "tp_mc": 2332646,
+    "tp_pct": 48,
+    "tp_note": "Median-Peak kleiner Coins \u00fcber 1\u20133 Tage"
+   }
+  },
+  {
+   "addr": "FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump",
+   "sym": "GG",
+   "name": "Grok Games Studio",
+   "mc": 159164,
+   "liq": 35890.77,
+   "vol24": 1133223.27,
+   "ch1": -32.09,
+   "ch24": 234,
+   "age_d": 0.8,
+   "buys": 11274,
+   "sells": 9054,
+   "top10": 25.673319767688664,
+   "insider": 1.81156844037913,
+   "cluster": 0,
+   "funnel": "alle Regeln",
+   "warns": [],
+   "risk_soft": [],
+   "src": "smart",
+   "score": 25,
+   "parts": {
+    "Smart-Money": 20,
+    "Kursbild": 0,
+    "Basis-Muster": 10,
+    "Markt-Qualit\u00e4t": 15,
+    "Bot-Historie": -20
+   },
+   "checks": {
+    "MC 159k (150k\u20131 Mio.)": true,
+    "Alter 0.8 Tage (1,5\u201314)": false,
+    "Liquidit\u00e4t 23 % der MC (\u226510 %)": true,
+    "24 h +234 % (kein Pump)": false,
+    "1 h -32 % (ruhig)": false,
+    "Volumen 712 % der MC (\u226530 %)": true
+   },
+   "shape": {},
+   "notes": [
+    "1 Pool-Wallet(s) kaufen gerade (493 $)",
+    "1 Pool-Wallet(s) halten den Coin",
+    "auf der Verlust-Sperre (ein Bot hat damit verloren)"
+   ],
+   "light": "gesperrt",
+   "smart": {
+    "sym": "GG",
+    "wallets": [
+     "2Suh6vEocM2eVQcfvtPZu91ZxXsXRVnaK2pVrV1YsueA"
+    ],
+    "good": 1,
+    "usd": 492.9,
+    "t": 1798843160
+   },
+   "hold": {
+    "n": 1,
+    "wallets": [
+     {
+      "wallet": "GAsnqm4XkNkPVgrAofNQ65jWf8f3tKCLHhE9ZqSy2AP1",
+      "usd": 1608.47,
+      "pnl10": 253.674,
+      "ohne_top": 58.428,
+      "win": 50.0,
+      "wal": true
+     }
+    ]
+   },
+   "plan": {
+    "stop_mc": 135289,
+    "stop_pct": -15,
+    "tp1_mc": 190997,
+    "tp1_pct": 20,
+    "tp_mc": 235563,
+    "tp_pct": 48,
+    "tp_note": "Median-Peak kleiner Coins \u00fcber 1\u20133 Tage"
    }
   },
   {
    "addr": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
    "sym": "Max",
    "name": "Pope Leo XIV Dog",
-   "mc": 2214444,
-   "liq": 138817.93,
-   "vol24": 1486454.4,
-   "ch1": -6.02,
-   "ch24": -32.34,
-   "age_d": 5.1,
-   "buys": 13787,
-   "sells": 11762,
-   "top10": 22.178140273873186,
-   "insider": 121.23247880351596,
+   "mc": 2080082,
+   "liq": 134429.36,
+   "vol24": 1531606.3,
+   "ch1": -4.52,
+   "ch24": -34.06,
+   "age_d": 5.2,
+   "buys": 14106,
+   "sells": 12018,
+   "top10": 22.157619503887105,
+   "insider": 121.25405230902292,
    "cluster": null,
    "funnel": "weich: Holder",
    "warns": [
@@ -793,22 +1040,22 @@
     "Bot-Historie": 0
    },
    "checks": {
-    "MC 2.2 Mio. (150k\u20131 Mio.)": false,
-    "Alter 5.1 Tage (1,5\u201314)": true,
+    "MC 2.1 Mio. (150k\u20131 Mio.)": false,
+    "Alter 5.2 Tage (1,5\u201314)": true,
     "Liquidit\u00e4t 6 % der MC (\u226510 %)": false,
-    "24 h -32 % (kein Pump)": true,
-    "1 h -6 % (ruhig)": true,
-    "Volumen 67 % der MC (\u226530 %)": true
+    "24 h -34 % (kein Pump)": true,
+    "1 h -5 % (ruhig)": true,
+    "Volumen 74 % der MC (\u226530 %)": true
    },
    "shape": {
-    "ath_mc": 4830664,
-    "low12_mc": 1966770,
-    "now_vs_ath": 46,
-    "h_since_low": 4,
-    "vol_up": 2.12,
-    "r1": -2,
-    "r6": -20,
-    "r24": -29,
+    "ath_mc": 4861773,
+    "low12_mc": 1919483,
+    "now_vs_ath": 43,
+    "h_since_low": 0,
+    "vol_up": 2.3,
+    "r1": -8,
+    "r6": -25,
+    "r24": -34,
     "profiles": {
      "R\u00fccksetzer im Aufw\u00e4rtstrend": false,
      "Trend nahe Hoch": false,
@@ -824,11 +1071,11 @@
    "smart": null,
    "hold": null,
    "plan": {
-    "stop_mc": 1882277,
+    "stop_mc": 1768070,
     "stop_pct": -15,
-    "tp1_mc": 2657333,
+    "tp1_mc": 2496098,
     "tp1_pct": 20,
-    "tp_mc": 3277377,
+    "tp_mc": 3078521,
     "tp_pct": 48,
     "tp_note": "Median-Peak kleiner Coins \u00fcber 1\u20133 Tage"
    }
@@ -837,16 +1084,16 @@
    "addr": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "sym": "mihao",
    "name": "ni hao cat",
-   "mc": 2650833,
-   "liq": 209565.97,
-   "vol24": 121516.35,
-   "ch1": -2.77,
-   "ch24": -1.42,
+   "mc": 2641588,
+   "liq": 208931.9,
+   "vol24": 119132.42,
+   "ch1": -0.06,
+   "ch24": -4.05,
    "age_d": 68.3,
-   "buys": 580,
-   "sells": 625,
-   "top10": 24.105959732086657,
-   "insider": 7.613323652461471,
+   "buys": 568,
+   "sells": 610,
+   "top10": 24.105959736427856,
+   "insider": 7.6133236538325395,
    "cluster": 0,
    "funnel": "alle Regeln",
    "warns": [
@@ -864,19 +1111,19 @@
     "Bot-Historie": 5
    },
    "checks": {
-    "MC 2.7 Mio. (150k\u20131 Mio.)": false,
+    "MC 2.6 Mio. (150k\u20131 Mio.)": false,
     "Alter 68.3 Tage (1,5\u201314)": false,
     "Liquidit\u00e4t 8 % der MC (\u226510 %)": false,
-    "24 h -1 % (kein Pump)": true,
-    "1 h -3 % (ruhig)": true,
+    "24 h -4 % (kein Pump)": true,
+    "1 h -0 % (ruhig)": true,
     "Volumen 5 % der MC (\u226530 %)": false
    },
    "shape": {
-    "ath_mc": 5037547,
-    "low12_mc": 2572665,
+    "ath_mc": 5024953,
+    "low12_mc": 2566234,
     "now_vs_ath": 53,
     "h_since_low": 30,
-    "vol_up": 0.89,
+    "vol_up": 0.9,
     "r1": 0,
     "r6": -2,
     "r24": -4,
@@ -901,7 +1148,7 @@
     "wallets": [
      {
       "wallet": "BeQiVujYgEpddTVg22z2j6ZqqVfdeeyzEBUYqHBGnRb8",
-      "usd": 5005.75,
+      "usd": 3708.99,
       "pnl10": 84.649,
       "ohne_top": 36.924,
       "win": 80.0,
@@ -910,97 +1157,11 @@
     ]
    },
    "plan": {
-    "stop_mc": 2253208,
+    "stop_mc": 2245350,
     "stop_pct": -15,
-    "tp1_mc": 3181000,
+    "tp1_mc": 3169906,
     "tp1_pct": 20,
-    "tp_mc": 3923233,
-    "tp_pct": 48,
-    "tp_note": "Median-Peak kleiner Coins \u00fcber 1\u20133 Tage"
-   }
-  },
-  {
-   "addr": "Ge87EtsjwRQbHaqQmKRno69RFTwh9bfSsm99XNxTpump",
-   "sym": "Jimothy",
-   "name": "Jimothy The Raccoon",
-   "mc": 1383970,
-   "liq": 245573.54,
-   "vol24": 112133.28,
-   "ch1": -3.04,
-   "ch24": -2.14,
-   "age_d": 169.5,
-   "buys": 511,
-   "sells": 389,
-   "top10": 15.486541888364956,
-   "insider": 16.32360247519765,
-   "cluster": null,
-   "funnel": "weich: Holder",
-   "warns": [],
-   "risk_soft": [
-    "Insider halten 16 %"
-   ],
-   "src": "smart",
-   "score": 19,
-   "parts": {
-    "Smart-Money": 5,
-    "Kursbild": 0,
-    "Basis-Muster": 10,
-    "Markt-Qualit\u00e4t": 10,
-    "Bot-Historie": 0,
-    "Risiko": -6
-   },
-   "checks": {
-    "MC 1.4 Mio. (150k\u20131 Mio.)": false,
-    "Alter 169.5 Tage (1,5\u201314)": false,
-    "Liquidit\u00e4t 18 % der MC (\u226510 %)": true,
-    "24 h -2 % (kein Pump)": true,
-    "1 h -3 % (ruhig)": true,
-    "Volumen 8 % der MC (\u226530 %)": false
-   },
-   "shape": {
-    "ath_mc": 1740429,
-    "low12_mc": 1367508,
-    "now_vs_ath": 80,
-    "h_since_low": 3,
-    "vol_up": 0.62,
-    "r1": -1,
-    "r6": -7,
-    "r24": 0,
-    "profiles": {
-     "R\u00fccksetzer im Aufw\u00e4rtstrend": false,
-     "Trend nahe Hoch": false,
-     "Seitw\u00e4rts, dann Volumen": false,
-     "Boden nach Absturz + Volumen": false,
-     "Boden nach Absturz": false
-    },
-    "best": null,
-    "pump": false
-   },
-   "notes": [
-    "1 Pool-Wallet(s) halten den Coin",
-    "Risiken: Insider halten 16 %"
-   ],
-   "light": "kein Signal",
-   "smart": null,
-   "hold": {
-    "n": 1,
-    "wallets": [
-     {
-      "wallet": "EAxufGvx96xvCJJLEFwgjWchZ7ZGVr26FEbDWcqpQfK5",
-      "usd": 5621.82,
-      "pnl10": 68.61,
-      "ohne_top": -11.518,
-      "win": 20.0,
-      "wal": false
-     }
-    ]
-   },
-   "plan": {
-    "stop_mc": 1176374,
-    "stop_pct": -15,
-    "tp1_mc": 1660764,
-    "tp1_pct": 20,
-    "tp_mc": 2048276,
+    "tp_mc": 3909550,
     "tp_pct": 48,
     "tp_note": "Median-Peak kleiner Coins \u00fcber 1\u20133 Tage"
    }
@@ -1009,16 +1170,16 @@
    "addr": "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump",
    "sym": "Imagine",
    "name": "Imagine Game Studio",
-   "mc": 1358026,
-   "liq": 112083.28,
-   "vol24": 212414.34,
-   "ch1": -17.57,
-   "ch24": -31.35,
+   "mc": 1341053,
+   "liq": 111156.34,
+   "vol24": 219275.05,
+   "ch1": -11.11,
+   "ch24": -34.77,
    "age_d": 140.2,
-   "buys": 1237,
-   "sells": 1386,
+   "buys": 1274,
+   "sells": 1460,
    "top10": 25.23830956474701,
-   "insider": 19.521401263233948,
+   "insider": 19.555194081568064,
    "cluster": null,
    "funnel": "weich: Holder",
    "warns": [
@@ -1028,32 +1189,32 @@
     "Insider halten 20 %"
    ],
    "src": "smart",
-   "score": 17,
+   "score": 21,
    "parts": {
     "Smart-Money": 10,
     "Kursbild": 0,
-    "Basis-Muster": 3,
+    "Basis-Muster": 7,
     "Markt-Qualit\u00e4t": 5,
     "Bot-Historie": 5,
     "Risiko": -6
    },
    "checks": {
-    "MC 1.4 Mio. (150k\u20131 Mio.)": false,
+    "MC 1.3 Mio. (150k\u20131 Mio.)": false,
     "Alter 140.2 Tage (1,5\u201314)": false,
     "Liquidit\u00e4t 8 % der MC (\u226510 %)": false,
-    "24 h -31 % (kein Pump)": true,
-    "1 h -18 % (ruhig)": false,
+    "24 h -35 % (kein Pump)": true,
+    "1 h -11 % (ruhig)": true,
     "Volumen 16 % der MC (\u226530 %)": false
    },
    "shape": {
-    "ath_mc": 3042857,
-    "low12_mc": 1255646,
-    "now_vs_ath": 45,
+    "ath_mc": 3066929,
+    "low12_mc": 1265579,
+    "now_vs_ath": 44,
     "h_since_low": 0,
-    "vol_up": 3.43,
-    "r1": -10,
-    "r6": -29,
-    "r24": -34,
+    "vol_up": 3.74,
+    "r1": -12,
+    "r6": -31,
+    "r24": -35,
     "profiles": {
      "R\u00fccksetzer im Aufw\u00e4rtstrend": false,
      "Trend nahe Hoch": false,
@@ -1076,7 +1237,7 @@
     "wallets": [
      {
       "wallet": "GAsnqm4XkNkPVgrAofNQ65jWf8f3tKCLHhE9ZqSy2AP1",
-      "usd": 27767.26,
+      "usd": 20904.28,
       "pnl10": 253.674,
       "ohne_top": 58.428,
       "win": 50.0,
@@ -1084,7 +1245,7 @@
      },
      {
       "wallet": "2L17Sw85Lh2Ca7ejEzWqyJsZ3yS4DxQhYr52X5H5xRns",
-      "usd": 13757.64,
+      "usd": 10357.29,
       "pnl10": 23.158,
       "ohne_top": -75.44,
       "win": 40.0,
@@ -1093,11 +1254,97 @@
     ]
    },
    "plan": {
-    "stop_mc": 1154322,
+    "stop_mc": 1139895,
     "stop_pct": -15,
-    "tp1_mc": 1629631,
+    "tp1_mc": 1609264,
     "tp1_pct": 20,
-    "tp_mc": 2009878,
+    "tp_mc": 1984758,
+    "tp_pct": 48,
+    "tp_note": "Median-Peak kleiner Coins \u00fcber 1\u20133 Tage"
+   }
+  },
+  {
+   "addr": "Ge87EtsjwRQbHaqQmKRno69RFTwh9bfSsm99XNxTpump",
+   "sym": "Jimothy",
+   "name": "Jimothy The Raccoon",
+   "mc": 1375486,
+   "liq": 244233.59,
+   "vol24": 111594.1,
+   "ch1": -2.36,
+   "ch24": -2.2,
+   "age_d": 169.6,
+   "buys": 512,
+   "sells": 387,
+   "top10": 15.486541888364956,
+   "insider": 16.32360247519765,
+   "cluster": null,
+   "funnel": "weich: Holder",
+   "warns": [],
+   "risk_soft": [
+    "Insider halten 16 %"
+   ],
+   "src": "smart",
+   "score": 19,
+   "parts": {
+    "Smart-Money": 5,
+    "Kursbild": 0,
+    "Basis-Muster": 10,
+    "Markt-Qualit\u00e4t": 10,
+    "Bot-Historie": 0,
+    "Risiko": -6
+   },
+   "checks": {
+    "MC 1.4 Mio. (150k\u20131 Mio.)": false,
+    "Alter 169.6 Tage (1,5\u201314)": false,
+    "Liquidit\u00e4t 18 % der MC (\u226510 %)": true,
+    "24 h -2 % (kein Pump)": true,
+    "1 h -2 % (ruhig)": true,
+    "Volumen 8 % der MC (\u226530 %)": false
+   },
+   "shape": {
+    "ath_mc": 1722608,
+    "low12_mc": 1353506,
+    "now_vs_ath": 80,
+    "h_since_low": 3,
+    "vol_up": 0.62,
+    "r1": -1,
+    "r6": -7,
+    "r24": 1,
+    "profiles": {
+     "R\u00fccksetzer im Aufw\u00e4rtstrend": false,
+     "Trend nahe Hoch": false,
+     "Seitw\u00e4rts, dann Volumen": false,
+     "Boden nach Absturz + Volumen": false,
+     "Boden nach Absturz": false
+    },
+    "best": null,
+    "pump": false
+   },
+   "notes": [
+    "1 Pool-Wallet(s) halten den Coin",
+    "Risiken: Insider halten 16 %"
+   ],
+   "light": "kein Signal",
+   "smart": null,
+   "hold": {
+    "n": 1,
+    "wallets": [
+     {
+      "wallet": "EAxufGvx96xvCJJLEFwgjWchZ7ZGVr26FEbDWcqpQfK5",
+      "usd": 5501.78,
+      "pnl10": 68.61,
+      "ohne_top": -11.518,
+      "win": 20.0,
+      "wal": false
+     }
+    ]
+   },
+   "plan": {
+    "stop_mc": 1169163,
+    "stop_pct": -15,
+    "tp1_mc": 1650583,
+    "tp1_pct": 20,
+    "tp_mc": 2035719,
     "tp_pct": 48,
     "tp_note": "Median-Peak kleiner Coins \u00fcber 1\u20133 Tage"
    }
@@ -1106,16 +1353,16 @@
    "addr": "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE",
    "sym": "SAM",
    "name": "Self Aware Meme",
-   "mc": 403277,
-   "liq": 49483.51,
-   "vol24": 1211765.64,
-   "ch1": -15.94,
-   "ch24": 72.74,
+   "mc": 343234,
+   "liq": 45550.83,
+   "vol24": 1200266.13,
+   "ch1": -9.99,
+   "ch24": 26.95,
    "age_d": 1.5,
-   "buys": 68872,
-   "sells": 30541,
-   "top10": 20.59635287023152,
-   "insider": 30.747815842124123,
+   "buys": 68503,
+   "sells": 30234,
+   "top10": 20.60226859914838,
+   "insider": 30.808562179481974,
    "cluster": null,
    "funnel": "weich: Holder",
    "warns": [],
@@ -1123,32 +1370,32 @@
     "Insider halten 31 %"
    ],
    "src": "trending",
-   "score": 15,
+   "score": 18,
    "parts": {
     "Smart-Money": 0,
     "Kursbild": 0,
-    "Basis-Muster": 17,
+    "Basis-Muster": 20,
     "Markt-Qualit\u00e4t": 10,
     "Bot-Historie": 0,
     "Risiko": -12
    },
    "checks": {
-    "MC 403k (150k\u20131 Mio.)": true,
+    "MC 343k (150k\u20131 Mio.)": true,
     "Alter 1.5 Tage (1,5\u201314)": true,
-    "Liquidit\u00e4t 12 % der MC (\u226510 %)": true,
-    "24 h +73 % (kein Pump)": true,
-    "1 h -16 % (ruhig)": false,
-    "Volumen 300 % der MC (\u226530 %)": true
+    "Liquidit\u00e4t 13 % der MC (\u226510 %)": true,
+    "24 h +27 % (kein Pump)": true,
+    "1 h -10 % (ruhig)": true,
+    "Volumen 350 % der MC (\u226530 %)": true
    },
    "shape": {
-    "ath_mc": 762212,
-    "low12_mc": 316759,
-    "now_vs_ath": 53,
-    "h_since_low": 4,
-    "vol_up": 0.58,
-    "r1": -6,
-    "r6": 9,
-    "r24": 32,
+    "ath_mc": 703577,
+    "low12_mc": 308436,
+    "now_vs_ath": 49,
+    "h_since_low": 1,
+    "vol_up": 0.55,
+    "r1": 1,
+    "r6": -18,
+    "r24": 1,
     "profiles": {
      "R\u00fccksetzer im Aufw\u00e4rtstrend": false,
      "Trend nahe Hoch": false,
@@ -1166,259 +1413,29 @@
    "smart": null,
    "hold": null,
    "plan": {
-    "stop_mc": 307256,
-    "stop_pct": -24,
-    "tp1_mc": 483932,
+    "stop_mc": 291749,
+    "stop_pct": -15,
+    "tp1_mc": 411881,
     "tp1_pct": 20,
-    "tp_mc": 596850,
+    "tp_mc": 507986,
     "tp_pct": 48,
     "tp_note": "Median-Peak kleiner Coins \u00fcber 1\u20133 Tage"
-   }
-  },
-  {
-   "addr": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
-   "sym": "$LEANBOY",
-   "name": "leanboy",
-   "mc": 207625,
-   "liq": 35963.77,
-   "vol24": 1364991.5,
-   "ch1": -25.34,
-   "ch24": -74.94,
-   "age_d": 1.3,
-   "buys": 54313,
-   "sells": 14382,
-   "top10": 17.166194920006596,
-   "insider": 28.315259615709472,
-   "cluster": null,
-   "funnel": "weich: Holder",
-   "warns": [],
-   "risk_soft": [
-    "Insider halten 28 %"
-   ],
-   "src": "smart+trending",
-   "score": 13,
-   "parts": {
-    "Smart-Money": 5,
-    "Kursbild": 0,
-    "Basis-Muster": 10,
-    "Markt-Qualit\u00e4t": 10,
-    "Bot-Historie": 0,
-    "Risiko": -12
-   },
-   "checks": {
-    "MC 208k (150k\u20131 Mio.)": true,
-    "Alter 1.3 Tage (1,5\u201314)": false,
-    "Liquidit\u00e4t 17 % der MC (\u226510 %)": true,
-    "24 h -75 % (kein Pump)": false,
-    "1 h -25 % (ruhig)": false,
-    "Volumen 657 % der MC (\u226530 %)": true
-   },
-   "shape": {
-    "ath_mc": 1166734,
-    "low12_mc": 187361,
-    "now_vs_ath": 18,
-    "h_since_low": 0,
-    "vol_up": 1.34,
-    "r1": -13,
-    "r6": -64,
-    "r24": -77,
-    "profiles": {
-     "R\u00fccksetzer im Aufw\u00e4rtstrend": false,
-     "Trend nahe Hoch": false,
-     "Seitw\u00e4rts, dann Volumen": false,
-     "Boden nach Absturz + Volumen": false,
-     "Boden nach Absturz": false
-    },
-    "best": null,
-    "pump": false
-   },
-   "notes": [
-    "1 Pool-Wallet(s) halten den Coin",
-    "Risiken: Insider halten 28 %"
-   ],
-   "light": "kein Signal",
-   "smart": null,
-   "hold": {
-    "n": 1,
-    "wallets": [
-     {
-      "wallet": "2Suh6vEocM2eVQcfvtPZu91ZxXsXRVnaK2pVrV1YsueA",
-      "usd": 2356.12,
-      "pnl10": 19.143,
-      "ohne_top": 4.475,
-      "win": 30.0,
-      "wal": true
-     }
-    ]
-   },
-   "plan": {
-    "stop_mc": 176481,
-    "stop_pct": -15,
-    "tp1_mc": 249150,
-    "tp1_pct": 20,
-    "tp_mc": 307285,
-    "tp_pct": 48,
-    "tp_note": "Median-Peak kleiner Coins \u00fcber 1\u20133 Tage"
-   }
-  },
-  {
-   "addr": "FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump",
-   "sym": "GG",
-   "name": "Grok Games Studio",
-   "mc": 216985,
-   "liq": 42090.78,
-   "vol24": 1100906.19,
-   "ch1": 27.43,
-   "ch24": 356,
-   "age_d": 0.8,
-   "buys": 11027,
-   "sells": 8857,
-   "top10": 26.330643540355354,
-   "insider": 1.7337770458412962,
-   "cluster": 0,
-   "funnel": "alle Regeln",
-   "warns": [],
-   "risk_soft": [],
-   "src": "smart",
-   "score": 10,
-   "parts": {
-    "Smart-Money": 5,
-    "Kursbild": 0,
-    "Basis-Muster": 10,
-    "Markt-Qualit\u00e4t": 15,
-    "Bot-Historie": -20
-   },
-   "checks": {
-    "MC 217k (150k\u20131 Mio.)": true,
-    "Alter 0.8 Tage (1,5\u201314)": false,
-    "Liquidit\u00e4t 19 % der MC (\u226510 %)": true,
-    "24 h +356 % (kein Pump)": false,
-    "1 h +27 % (ruhig)": false,
-    "Volumen 507 % der MC (\u226530 %)": true
-   },
-   "shape": {},
-   "notes": [
-    "1 Pool-Wallet(s) halten den Coin",
-    "auf der Verlust-Sperre (ein Bot hat damit verloren)"
-   ],
-   "light": "gesperrt",
-   "smart": null,
-   "hold": {
-    "n": 1,
-    "wallets": [
-     {
-      "wallet": "GAsnqm4XkNkPVgrAofNQ65jWf8f3tKCLHhE9ZqSy2AP1",
-      "usd": 1647.47,
-      "pnl10": 253.674,
-      "ohne_top": 58.428,
-      "win": 50.0,
-      "wal": true
-     }
-    ]
-   },
-   "plan": {
-    "stop_mc": 184437,
-    "stop_pct": -15,
-    "tp1_mc": 260382,
-    "tp1_pct": 20,
-    "tp_mc": 321138,
-    "tp_pct": 48,
-    "tp_note": "Median-Peak kleiner Coins \u00fcber 1\u20133 Tage"
-   }
-  },
-  {
-   "addr": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-   "sym": "SOLC",
-   "name": "Solana Classic",
-   "mc": 1321249,
-   "liq": 112304.96,
-   "vol24": 401859.29,
-   "ch1": -0.81,
-   "ch24": -39.6,
-   "age_d": 12.0,
-   "buys": 2898,
-   "sells": 2625,
-   "top10": 20.65077122856654,
-   "insider": 39.30254414391332,
-   "cluster": null,
-   "funnel": "weich: Holder",
-   "warns": [
-    "Liquidit\u00e4t 8 % der MC"
-   ],
-   "risk_soft": [
-    "Insider halten 39 %"
-   ],
-   "src": "trending",
-   "score": 10,
-   "parts": {
-    "Smart-Money": 0,
-    "Kursbild": 15,
-    "Basis-Muster": 10,
-    "Markt-Qualit\u00e4t": 5,
-    "Bot-Historie": 0,
-    "Risiko": -20
-   },
-   "checks": {
-    "MC 1.3 Mio. (150k\u20131 Mio.)": false,
-    "Alter 12.0 Tage (1,5\u201314)": true,
-    "Liquidit\u00e4t 8 % der MC (\u226510 %)": false,
-    "24 h -40 % (kein Pump)": false,
-    "1 h -1 % (ruhig)": true,
-    "Volumen 30 % der MC (\u226530 %)": true
-   },
-   "shape": {
-    "ath_mc": 5390394,
-    "low12_mc": 1204511,
-    "now_vs_ath": 25,
-    "h_since_low": 95,
-    "vol_up": 2.39,
-    "r1": 1,
-    "r6": -27,
-    "r24": -42,
-    "profiles": {
-     "R\u00fccksetzer im Aufw\u00e4rtstrend": false,
-     "Trend nahe Hoch": false,
-     "Seitw\u00e4rts, dann Volumen": false,
-     "Boden nach Absturz + Volumen": true,
-     "Boden nach Absturz": true
-    },
-    "best": [
-     "Boden nach Absturz + Volumen",
-     15
-    ],
-    "pump": false
-   },
-   "notes": [
-    "Kursbild: Boden nach Absturz + Volumen",
-    "Risiken: Insider halten 39 %"
-   ],
-   "light": "kein Signal",
-   "smart": null,
-   "hold": null,
-   "plan": {
-    "stop_mc": 1123062,
-    "stop_pct": -15,
-    "tp1_mc": 1585499,
-    "tp1_pct": 20,
-    "tp_mc": 2642498,
-    "tp_pct": 100,
-    "tp_note": "Ziel aus dem R\u00fcckblick-Test"
    }
   },
   {
    "addr": "Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump",
    "sym": "KINS",
    "name": "Kintara",
-   "mc": 1811875,
-   "liq": 174282.71,
-   "vol24": 1557171.69,
-   "ch1": -13.35,
-   "ch24": 411,
-   "age_d": 224.2,
-   "buys": 17417,
-   "sells": 21929,
-   "top10": 19.88926610100185,
-   "insider": 268.99840708659207,
+   "mc": 1712763,
+   "liq": 169333.33,
+   "vol24": 1587906.23,
+   "ch1": -6.85,
+   "ch24": 392,
+   "age_d": 224.3,
+   "buys": 17801,
+   "sells": 22257,
+   "top10": 19.889284639020595,
+   "insider": 269.1504220939499,
    "cluster": null,
    "funnel": "weich: Holder",
    "warns": [
@@ -1428,31 +1445,31 @@
     "Insider-Daten unplausibel"
    ],
    "src": "trending",
-   "score": 8,
+   "score": 12,
    "parts": {
     "Smart-Money": 0,
     "Kursbild": 0,
-    "Basis-Muster": 3,
+    "Basis-Muster": 7,
     "Markt-Qualit\u00e4t": 5,
     "Bot-Historie": 0
    },
    "checks": {
-    "MC 1.8 Mio. (150k\u20131 Mio.)": false,
-    "Alter 224.2 Tage (1,5\u201314)": false,
+    "MC 1.7 Mio. (150k\u20131 Mio.)": false,
+    "Alter 224.3 Tage (1,5\u201314)": false,
     "Liquidit\u00e4t 10 % der MC (\u226510 %)": false,
-    "24 h +411 % (kein Pump)": false,
-    "1 h -13 % (ruhig)": false,
-    "Volumen 86 % der MC (\u226530 %)": true
+    "24 h +392 % (kein Pump)": false,
+    "1 h -7 % (ruhig)": true,
+    "Volumen 93 % der MC (\u226530 %)": true
    },
    "shape": {
-    "ath_mc": 3316580,
-    "low12_mc": 1087113,
-    "now_vs_ath": 55,
-    "h_since_low": 3,
-    "vol_up": 4.09,
-    "r1": -3,
-    "r6": 8,
-    "r24": 411,
+    "ath_mc": 3248114,
+    "low12_mc": 1064671,
+    "now_vs_ath": 53,
+    "h_since_low": 0,
+    "vol_up": 4.24,
+    "r1": -6,
+    "r6": 5,
+    "r24": 394,
     "profiles": {
      "R\u00fccksetzer im Aufw\u00e4rtstrend": false,
      "Trend nahe Hoch": false,
@@ -1468,11 +1485,11 @@
    "smart": null,
    "hold": null,
    "plan": {
-    "stop_mc": 1268312,
+    "stop_mc": 1198934,
     "stop_pct": -30,
-    "tp1_mc": 2174250,
+    "tp1_mc": 2055316,
     "tp1_pct": 20,
-    "tp_mc": 2681575,
+    "tp_mc": 2534889,
     "tp_pct": 48,
     "tp_note": "Median-Peak kleiner Coins \u00fcber 1\u20133 Tage"
    }
@@ -1481,20 +1498,20 @@
    "addr": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
    "sym": "SKYNET",
    "name": "Skynet",
-   "mc": 2140017,
-   "liq": 139366.29,
-   "vol24": 113258.68,
-   "ch1": 1.96,
-   "ch24": -27.5,
+   "mc": 2128732,
+   "liq": 138361.39,
+   "vol24": 114231.77,
+   "ch1": -0.8,
+   "ch24": -28.02,
    "age_d": 18.0,
-   "buys": 221,
-   "sells": 286,
-   "top10": 32.85196756591568,
-   "insider": 6.783087885296673,
+   "buys": 232,
+   "sells": 292,
+   "top10": 32.858110386442284,
+   "insider": 6.783563036540409,
    "cluster": null,
    "funnel": "weich: Contract",
    "warns": [
-    "Liquidit\u00e4t 7 % der MC"
+    "Liquidit\u00e4t 6 % der MC"
    ],
    "risk_soft": [
     "LP nur 0 % gelockt"
@@ -1512,20 +1529,20 @@
    "checks": {
     "MC 2.1 Mio. (150k\u20131 Mio.)": false,
     "Alter 18.0 Tage (1,5\u201314)": false,
-    "Liquidit\u00e4t 7 % der MC (\u226510 %)": false,
+    "Liquidit\u00e4t 6 % der MC (\u226510 %)": false,
     "24 h -28 % (kein Pump)": true,
-    "1 h +2 % (ruhig)": true,
+    "1 h -1 % (ruhig)": true,
     "Volumen 5 % der MC (\u226530 %)": false
    },
    "shape": {
-    "ath_mc": 8748957,
-    "low12_mc": 2140017,
-    "now_vs_ath": 24,
+    "ath_mc": 8213922,
+    "low12_mc": 1997420,
+    "now_vs_ath": 26,
     "h_since_low": 0,
-    "vol_up": 1.06,
-    "r1": -5,
-    "r6": -14,
-    "r24": -31,
+    "vol_up": 1.14,
+    "r1": 0,
+    "r6": -9,
+    "r24": -27,
     "profiles": {
      "R\u00fccksetzer im Aufw\u00e4rtstrend": false,
      "Trend nahe Hoch": false,
@@ -1548,7 +1565,7 @@
     "wallets": [
      {
       "wallet": "5EKr7rmm7myZq4kXr3tQ6P87MvNVc66tKbcYcskBrCkx",
-      "usd": 3665.47,
+      "usd": 3363.57,
       "pnl10": 199.802,
       "ohne_top": -29.94,
       "win": 20.0,
@@ -1557,32 +1574,127 @@
     ]
    },
    "plan": {
-    "stop_mc": 1819014,
+    "stop_mc": 1809422,
     "stop_pct": -15,
-    "tp1_mc": 2568020,
+    "tp1_mc": 2554478,
     "tp1_pct": 20,
-    "tp_mc": 3167225,
+    "tp_mc": 3150523,
     "tp_pct": 48,
     "tp_note": "Median-Peak kleiner Coins \u00fcber 1\u20133 Tage"
+   }
+  },
+  {
+   "addr": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+   "sym": "SOLC",
+   "name": "Solana Classic",
+   "mc": 1386085,
+   "liq": 114909.37,
+   "vol24": 393352.02,
+   "ch1": 4.13,
+   "ch24": -41.07,
+   "age_d": 12.0,
+   "buys": 2844,
+   "sells": 2571,
+   "top10": 20.65382903996969,
+   "insider": 39.318616163965295,
+   "cluster": null,
+   "funnel": "weich: Holder",
+   "warns": [
+    "Liquidit\u00e4t 8 % der MC"
+   ],
+   "risk_soft": [
+    "Insider halten 39 %"
+   ],
+   "src": "trending",
+   "score": 0,
+   "parts": {
+    "Smart-Money": 0,
+    "Kursbild": 8,
+    "Basis-Muster": 7,
+    "Markt-Qualit\u00e4t": 5,
+    "Bot-Historie": 0,
+    "Risiko": -20
+   },
+   "checks": {
+    "MC 1.4 Mio. (150k\u20131 Mio.)": false,
+    "Alter 12.0 Tage (1,5\u201314)": true,
+    "Liquidit\u00e4t 8 % der MC (\u226510 %)": false,
+    "24 h -41 % (kein Pump)": false,
+    "1 h +4 % (ruhig)": true,
+    "Volumen 28 % der MC (\u226530 %)": false
+   },
+   "shape": {
+    "ath_mc": 5500138,
+    "low12_mc": 1229034,
+    "now_vs_ath": 25,
+    "h_since_low": 96,
+    "vol_up": 1.46,
+    "r1": 0,
+    "r6": -31,
+    "r24": -34,
+    "profiles": {
+     "R\u00fccksetzer im Aufw\u00e4rtstrend": false,
+     "Trend nahe Hoch": false,
+     "Seitw\u00e4rts, dann Volumen": false,
+     "Boden nach Absturz + Volumen": false,
+     "Boden nach Absturz": true
+    },
+    "best": [
+     "Boden nach Absturz",
+     8
+    ],
+    "pump": false
+   },
+   "notes": [
+    "Kursbild: Boden nach Absturz",
+    "Risiken: Insider halten 39 %"
+   ],
+   "light": "kein Signal",
+   "smart": null,
+   "hold": null,
+   "plan": {
+    "stop_mc": 1178172,
+    "stop_pct": -15,
+    "tp1_mc": 1663302,
+    "tp1_pct": 20,
+    "tp_mc": 2772170,
+    "tp_pct": 100,
+    "tp_note": "Ziel aus dem R\u00fcckblick-Test"
    }
   }
  ],
  "running": [
   {
+   "addr": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
+   "sym": "LM",
+   "mc": 322936,
+   "ch1": -27.58,
+   "ch24": 1120,
+   "age_d": 0.3
+  },
+  {
    "addr": "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump",
    "sym": "DIABLO",
-   "mc": 270363,
-   "ch1": -10.16,
-   "ch24": 504,
+   "mc": 330644,
+   "ch1": 14.54,
+   "ch24": 639,
    "age_d": 0.5
   },
   {
    "addr": "FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump",
    "sym": "GG",
-   "mc": 216985,
-   "ch1": 27.43,
-   "ch24": 356,
+   "mc": 159164,
+   "ch1": -32.09,
+   "ch24": 234,
    "age_d": 0.8
+  },
+  {
+   "addr": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
+   "sym": "pixel",
+   "mc": 130597,
+   "ch1": -5.73,
+   "ch24": 216,
+   "age_d": 15.2
   }
  ],
  "unsafe_smart": [],
